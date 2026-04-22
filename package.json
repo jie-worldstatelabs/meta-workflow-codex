@@ -1,0 +1,5 @@
+{
+  "name": "meta-workflow",
+  "version": "1.16.0",
+  "description": "Codex-compatible packaging of the meta-workflow state-machine development plugin"
+}

@@ -1,0 +1,44 @@
+{
+  "name": "meta-workflow",
+  "version": "1.16.0",
+  "description": "Config-driven development workflows as a state machine for Codex.",
+  "author": {
+    "name": "jie",
+    "url": "https://github.com/jie-worldstatelabs"
+  },
+  "homepage": "https://github.com/jie-worldstatelabs/meta-workflow-codex",
+  "repository": "https://github.com/jie-worldstatelabs/meta-workflow-codex",
+  "license": "MIT",
+  "keywords": [
+    "workflow",
+    "state-machine",
+    "planning",
+    "review",
+    "qa",
+    "codex"
+  ],
+  "skills": "./skills/",
+  "hooks": "./hooks/hooks.json",
+  "interface": {
+    "displayName": "Meta Workflow",
+    "shortDescription": "State-machine workflows for multi-stage coding runs",
+    "longDescription": "Run plan, execute, verify, review, and QA workflows as a config-driven state machine with optional cloud mirroring and resumable sessions.",
+    "developerName": "jie",
+    "category": "Coding",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/jie-worldstatelabs/meta-workflow-codex",
+    "privacyPolicyURL": "https://workflows.worldstatelabs.com/privacy",
+    "termsOfServiceURL": "https://workflows.worldstatelabs.com/terms",
+    "defaultPrompt": [
+      "Start a meta-workflow run for this task.",
+      "Create a reusable workflow for this coding process.",
+      "Resume the interrupted meta-workflow session."
+    ],
+    "brandColor": "#2563EB",
+    "screenshots": []
+  }
+}

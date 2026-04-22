@@ -1,0 +1,12 @@
+{
+  "initial_stage": "analyze",
+  "terminal_stages": ["complete"],
+  "stages": {
+    "analyze": {
+      "interruptible": true,
+      "execution": { "type": "inline" },
+      "transitions": { "done": "complete" },
+      "inputs": { "required": [], "optional": [] }
+    }
+  }
+}

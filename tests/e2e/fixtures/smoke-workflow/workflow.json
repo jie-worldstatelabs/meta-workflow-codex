@@ -1,0 +1,12 @@
+{
+  "initial_stage": "smoke",
+  "terminal_stages": ["complete"],
+  "stages": {
+    "smoke": {
+      "interruptible": false,
+      "execution": { "type": "inline" },
+      "transitions": { "passed": "complete" },
+      "inputs": { "required": [], "optional": [] }
+    }
+  }
+}
