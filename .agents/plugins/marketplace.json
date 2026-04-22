@@ -7,8 +7,9 @@
     {
       "name": "meta-workflow",
       "source": {
-        "source": "local",
-        "path": "./"
+        "source": "url",
+        "url": "https://github.com/jie-worldstatelabs/meta-workflow-codex.git",
+        "ref": "main"
       },
       "policy": {
         "installation": "AVAILABLE",
